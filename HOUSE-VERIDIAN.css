@@ -537,15 +537,8 @@ a[href$="557272"] >div.cave-grid>img {
 	border: 0px;
 	border-radius: 0px !important;
 }
-.mound-grid img /* Mound(s) */ {
-
-	width: 0;
-	height: 0;
-	padding-top: 10px;
-	padding-right: 120px
-}
 a[href$="267886"] >div.mound-grid>img {
-	content: url('https://images.pexels.com/photos/8552607/pexels-photo-8552607.jpeg?_gl=1*m1knii*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5Mjk4NTEkbzQkZzEkdDE3OTU5Mjk5NTEkajQ5JGwwJGgw')!important;
+	content: url('https://iili.io/oBWN2Pp.png')!important;
 	padding-left: 0%;
 	height: 100%;	
 	width:250px;
