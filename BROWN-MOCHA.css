@@ -559,7 +559,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img:hover {
 /* CAVES */
 
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('https://iili.io/3xFqwj2.png')!important;
+	content: url('https://images.pexels.com/photos/20458967/pexels-photo-20458967.jpeg?_gl=1*1cad68s*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5MTUyNzEkbzEkZzEkdDE3OTU5MTUzMTEkajIwJGwwJGgw')!important;
 	padding-left: 0%;
 	height: 60px;	
 	width:250px;
@@ -577,7 +577,7 @@ div.cave-grid>img:hover{
 }
 
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-	content: url('https://iili.io/3xFqjTl.png')!important;
+	content: url('https://images.pexels.com/photos/20458967/pexels-photo-20458967.jpeg?_gl=1*1cad68s*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5MTUyNzEkbzEkZzEkdDE3OTU5MTUzMTEkajIwJGwwJGgw')!important;
 	padding-left: 0%;
 	height: 60px;	
 	width:250px;
