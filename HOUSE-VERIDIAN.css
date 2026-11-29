@@ -544,6 +544,17 @@ a[href$="557272"] >div.cave-grid>img {
 	padding-top: 10px;
 	padding-right: 120px
 }
+a[href$="267886"] >div.mound-grid>img {
+	content: url('https://images.pexels.com/photos/8552607/pexels-photo-8552607.jpeg?_gl=1*m1knii*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5Mjk4NTEkbzQkZzEkdDE3OTU5Mjk5NTEkajQ5JGwwJGgw')!important;
+	padding-left: 0%;
+	height: 100%;	
+	width:250px;
+	opacity: 0.7;
+	border: 0px ridge;
+	overflow: hidden;
+	border: 0px;
+	border-radius: 0px !important;
+}
 /* MAKES BOXES/DESCRIPTION SHOW ON MOBILE */
 @media only screen and (max-width: 767px) {
         .container.main .hidden-xs {
