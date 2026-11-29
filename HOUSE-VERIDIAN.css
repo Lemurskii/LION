@@ -434,12 +434,12 @@ table#player img {
 }
 /* LIODEN LOGO REPLACER */
 div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
-  content: url('https://iili.io/oBMfU6G.png');
+  content: url('https://iili.io/oBMnMDN.png');
   opacity: 1;
 	transition: 1s !important;
 }
 div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img:hover {
-	content: url('https://iili.io/oBMfU6G.png');
+	content: url('https://iili.io/oBMnMDN.png');
 	opacity: 0.75;
 	transition: 1s !important;
 }
