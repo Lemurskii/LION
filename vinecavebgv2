@@ -1,0 +1,152 @@
+element.style {
+}
+body {
+    text-wrap: stable;
+}
+@media (min-width: 768px) {
+    body {
+        font-family: "OpenSans", Helvetica, Tahoma, Arial, sans-serif;
+        background: #00020F url(https://static.lioden.com/images/dynamic/backgrounds/ubhubhubhucr.png) fixed;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        font-size: 14px;
+    }
+}
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+    background-color: #fff;
+}
+body {
+    margin: 0;
+}
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+user agent stylesheet
+body {
+    display: block;
+    margin: 8px;
+}
+:root {
+    --bg-container-color: #8CA5A1;
+    --bg-submenu-highlight: #A3B3B0;
+    --bg-submenu-badge: #45595a;
+    --bg-row-card-footer: #FFF5E8;
+    --selector-item-focus-bg: #D6E1DD;
+    --selector-item-focus-outline: #45595A;
+    --bugbox-comment-hr: #8B9896;
+    --bugbox-attachment-bg: #D6E1DD;
+    --bugbox-attachment-border: #7D9290;
+    --bugbox-attachment-preview-bg: #EEF4F1;
+    --bugbox-attachment-preview-border: #7D9290;
+    --bg-row-secondary-active: #D3D8D8;
+    --bg-row-secondary-accent: #45595A;
+    --bg-row-secondary-badge: #45595A;
+    --text-row-secondary-badge: #FFF;
+    --guide-border: #333E45;
+    --guide-cover-bg: #D6E1DD;
+    --guide-cover-inset: #EEF4F1;
+    --guide-accent: #45595A;
+    --guide-heading: #22464D;
+    --guide-reference-bg: #A3B3B0;
+    --guide-toc-bg: #EEF4F1;
+    --guide-toc-border: #7D9290;
+    --guide-toc-hover-bg: #A3B3B0;
+    --guide-toc-hover-text: #142A2F;
+    --guide-chapter-bg: #F2F6F4;
+    --guide-chapter-header-bg: #45595A;
+    --guide-chapter-header-text: #FFF;
+    --guide-chapter-subtitle: #D6E1DD;
+    --guide-chapter-number-bg: #A3B3B0;
+    --guide-chapter-number-border: #D6E1DD;
+    --guide-note-bg: #D6E1DD;
+    --guide-indicator-compatible-bg: #E7F0E6;
+    --guide-indicator-compatible-border: #6F8975;
+    --guide-indicator-warning-bg: #F5EDD2;
+    --guide-indicator-warning-border: #A59267;
+    --guide-indicator-conflict-bg: #F3E4E4;
+    --guide-indicator-conflict-border: #9B6969;
+    --stage-editor-cell-bg: #EEF4F1;
+    --stage-editor-label-bg: #A0B3AF;
+    --stage-editor-label-text: #1D3438;
+    --stage-editor-row-border: rgba(51, 62, 69, 0.45);
+    --stage-editor-row-border-soft: rgba(51, 62, 69, 0.25);
+    --stage-editor-note-bg: #D6E1DD;
+    --stage-editor-note-border: #7D9290;
+    --stage-editor-scroll-shadow: rgba(20, 42, 47, 0.18);
+    --stage-editor-scroll-clear: rgba(20, 42, 47, 0);
+    --stage-editor-changed-bg: #E7F0E6;
+    --stage-editor-changed-border: #6F8975;
+    --stage-editor-changed-text: #2F5F3E;
+Show all properties (1 more)
+}
+:root {
+    --bs-breakpoint-xs: 0;
+    --bs-breakpoint-sm: 576px;
+    --bs-breakpoint-md: 768px;
+    --bs-breakpoint-lg: 992px;
+    --bs-breakpoint-xl: 1200px;
+    --bs-breakpoint-xxl: 1400px;
+}
+:root {
+    --bs-border-radius: 0.375rem;
+    --bs-border-radius-sm: 0.25rem;
+    --bs-border-radius-lg: 0.5rem;
+    --bs-border-radius-xl: 1rem;
+    --bs-border-radius-2xl: 2rem;
+}
+:host, :root {
+    --fa-family-classic: "Font Awesome 7 Pro";
+    --fa-font-thin: normal 100 1em / 1 var(--fa-family-classic);
+    --fa-style-family-classic: var(--fa-family-classic);
+}
+:host, :root {
+    --fa-font-solid: normal 900 1em / 1 var(--fa-family-classic);
+}
+:host, :root {
+    --fa-font-regular: normal 400 1em / 1 var(--fa-family-classic);
+}
+:host, :root {
+    --fa-font-light: normal 300 1em / 1 var(--fa-family-classic);
+}
+:host, :root {
+    --fa-family-duotone: "Font Awesome 7 Duotone";
+    --fa-font-duotone: normal 900 1em / 1 var(--fa-family-duotone);
+    --fa-style-family-duotone: var(--fa-family-duotone);
+}
+:host, :root {
+    --fa-family-brands: "Font Awesome 7 Brands";
+    --fa-font-brands: normal 400 1em / 1 var(--fa-family-brands);
+}
+html {
+    font-size: 10px;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+html {
+    font-family: sans-serif;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+:before, :after {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+:before, :after {
+    -webkit-box-sizing
+Box Model addition in CSS3.
+: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+<style>
+@font-face {
+    font-family: 'OpenSans';
+    src: url(../fonts/OpenSans-Regular.ttf) format('truetype');
+}
