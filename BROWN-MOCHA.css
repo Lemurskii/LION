@@ -598,7 +598,7 @@ div.cave-grid>img[src$="unsortedlionsbanner.png"] {
 	border: 0px;
 	border-radius: 10px 10px 0px 0px !important;
 }
-div.cave-grid>img {
+a[href$="558351"]>div.cave-grid>img {
 	content: url('https://iili.io/3xFqNQS.png')!important;
 	padding-left: 0%;
 	height: 100%;	
