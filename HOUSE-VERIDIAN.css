@@ -445,7 +445,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img:hover {
 }
 /* CAVES */
 div.cave-grid>img[src$="nestingbanner.png"] {
-	content: url('https://iili.io/3nxP4tf.png')!important;
+	content: url('https://images.pexels.com/photos/18042024/pexels-photo-18042024.jpeg?_gl=1*2fync9*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5MTc4NjkkbzIkZzEkdDE3OTU5MTg2NDckajQyJGwwJGgw')!important;
 	padding-left: 0%;
 	height: 60px;	
 	width:250px;
@@ -461,7 +461,7 @@ div.cave-grid>img:hover{
 	transition: 0.5s !important;
 }
 div.cave-grid>img[src$="prideoverviewbanner.png"] {
-	content: url('https://iili.io/3nxPgus.png')!important;
+	content: url('https://images.pexels.com/photos/11153557/pexels-photo-11153557.jpeg?_gl=1*1dzms0p*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5MTc4NjkkbzIkZzEkdDE3OTU5MTg1MDUkajIxJGwwJGgw')!important;
 	padding-left: 0%;
 	height: 60px;	
 	width:250px;
@@ -472,7 +472,7 @@ div.cave-grid>img[src$="prideoverviewbanner.png"] {
 	border-radius: 10px 10px 0px 0px !important;
 }
 div.cave-grid>img[src$="unsortedlionsbanner.png"] {
-	content: url('https://iili.io/3nxPrwG.png')!important;
+	content: url('https://images.pexels.com/photos/6318163/pexels-photo-6318163.jpeg?_gl=1*bl8ggn*_ga*ODUxMjk0NDQwLjE3OTU5MTUyNzE.*_ga_8JE65Q40S6*czE3OTU5MTc4NjkkbzIkZzEkdDE3OTU5MTg2NzQkajE1JGwwJGgw')!important;
 	padding-left: 0%;
 	height: 60px;	
 	width:250px;
